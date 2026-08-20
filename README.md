@@ -3,7 +3,8 @@
 本仓库已纳入开源项目 [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)（主题/关键词 → 自动生成短视频）。
 
 代码在目录：`MoneyPrinterTurbo/`  
-上游版本见：`MoneyPrinterTurbo/UPSTREAM.txt`
+上游版本见：`MoneyPrinterTurbo/UPSTREAM.txt`  
+**完整交接文档（换仓库带走这一份）：** `MoneyPrinterTurbo-部署与Pexels申请.md`
 
 ---
 
